@@ -1,3 +1,19 @@
+# [YOUR NAME] – GIS Portfolio
+
+## About
+[2–3 sentences about yourself and your GIS background.]
+
+## Projects
+Links to course projects will be added as part of this assignment.
+
+## Skills
+[List of tools and technologies that you know.]
+This template is a starting point — you are encouraged to expand it, add additional sections, or restructure it entirely to better reflect your professional identity. The only requirement is that it is relevant, appropriate, and presentable to a professional audience.
+
+Commit the updated README before moving on.
+
+
+
 # gist-604b-assignment1
 GIST 604B Assignment 1: GitHub Repository Management
 
